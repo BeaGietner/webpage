@@ -183,6 +183,9 @@ li { margin-bottom: 0.3rem; }
 }
 .two-col section { margin-bottom: 0; }
 
+.interest-list { columns: 2; column-gap: 2.5rem; }
+.interest-list li { break-inside: avoid; }
+
 .social { display: flex; flex-wrap: wrap; gap: 0.4rem 1.3rem; list-style: none; margin: 1.1rem 0 0; padding: 0; }
 .social li { margin: 0; }
 .social a { display: block; color: var(--ink); line-height: 0; }
@@ -287,6 +290,7 @@ li { margin-bottom: 0.3rem; }
   .hero { grid-template-columns: 1fr; gap: 1.25rem; }
   .photo { width: 9.5rem; }
   .two-col { grid-template-columns: 1fr; }
+  .interest-list { columns: 1; }
   .two-col section + section { margin-top: 2.5rem; }
   .courses li { grid-template-columns: 1fr; }
 }
