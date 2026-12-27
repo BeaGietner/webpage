@@ -8,42 +8,29 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-    <header class="site-header">
-        <div class="wrap">
-            <a class="site-name" href="index.html">Beatriz Gietner</a>
-            <nav class="site-nav" aria-label="Main">
-                <a href="research.html">Research/Teaching</a>
-                <a href="writing.html">Writing</a>
-                <a href="resources.html" aria-current="page">Resources</a>
-            </nav>
-        </div>
-    </header>
+    <div class="page">
+        <header class="top">
+            <div>
+                <p class="name"><a href="index.html">Beatriz Gietner</a></p>
+                <nav class="row menu" aria-label="Main">
+                    <a href="research.html">Research/Teaching</a>
+                    <a href="writing.html">Writing</a>
+                    <a href="resources.html" aria-current="page">Resources</a>
+                    <a href="CV.pdf">CV</a>
+                </nav>
+            </div>
+        </header>
 
-    <main class="wrap">
-        <h1>Resources</h1>
+        <main>
+        <h1 class="visually-hidden">Resources</h1>
 
-        <div class="resources-layout">
-            <nav class="toc" aria-label="On this page">
-                <h2>On this page</h2>
-                <ul>
-                    <li class="group">Learning</li>
-                    <li><a href="#r-python-latex">R/Python/LaTeX</a></li>
-                    <li><a href="#econometrics">Econometrics/Stats/ML</a></li>
-                    <li><a href="#macro">Macro</a></li>
-                    <li><a href="#micro">Applied/Micro</a></li>
-                    <li><a href="#papers">Papers to read</a></li>
-                    <li><a href="#how-to-econ">How to Econ</a></li>
-                    <li><a href="#datasets">Datasets</a></li>
-                    <li class="group">Reading and listening</li>
-                    <li><a href="#blogs">Blogs</a></li>
-                    <li><a href="#newsletters">Newsletters</a></li>
-                    <li><a href="#books">Books</a></li>
-                    <li><a href="#podcasts">Podcasts</a></li>
-                </ul>
-            </nav>
+        <nav class="toc" aria-label="On this page">
+            <p><strong>Learning:</strong> <a href="#r-python-latex">R/Python/LaTeX</a>, <a href="#econometrics">Econometrics/Stats/ML</a>, <a href="#macro">Macro</a>, <a href="#micro">Applied/Micro</a>, <a href="#papers">Papers to read</a>, <a href="#how-to-econ">How to Econ</a>, <a href="#datasets">Datasets</a></p>
+            <p><strong>Reading and listening:</strong> <a href="#blogs">Blogs</a>, <a href="#newsletters">Newsletters</a>, <a href="#books">Books</a>, <a href="#podcasts">Podcasts</a></p>
+        </nav>
 
             <div class="resources">
                 <div class="filter">
@@ -324,8 +311,8 @@
                     </ul>
                 </section>
             </div>
-        </div>
-    </main>
+        </main>
+    </div>
 
     <script>
         // Typing in the search box hides the links (and headings) that don't match.
