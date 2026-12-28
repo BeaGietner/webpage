@@ -42,7 +42,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .photo { flex: none; padding: 0; border: 0; background: none; cursor: pointer; }
 .photo img { display: block; width: 8.25rem; height: 10.5rem; object-fit: cover; }
 
-.contact { margin-top: 2rem; }
+.contact { margin-top: 0.9rem; }
+.contact a { color: #222; line-height: 0; }
+.contact a:hover { color: #8b0000; }
+.contact svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
 
 /* ---------- Text ---------- */
 
